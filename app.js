@@ -44,7 +44,8 @@ const publishedLessonPages = new Map([
   [16, "lesson-16.html"],
   [17, "lesson-17.html"],
   [18, "lesson-18.html"],
-  [19, "lesson-19.html"]
+  [19, "lesson-19.html"],
+  [20, "lesson-20.html"]
 ]);
 
 const navToggle = document.querySelector(".nav-toggle");
